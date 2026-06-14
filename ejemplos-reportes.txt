@@ -1,0 +1,9 @@
+{
+  "tipo": "Seguridad",
+  "descripcion": "Presencia frecuente de personas consumiendo sustancias ilícitas en un parque del barrio"
+}
+
+{
+  "tipo": "Movilidad",
+  "descripcion": "Semáforo fuera de servicio en una intersección con alto flujo vehicular"
+}

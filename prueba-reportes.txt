@@ -1,0 +1,14 @@
+cuando se hace la peticion de consulta al servidor sin antes haber reslizado el ingreso de datos por el metood POST el servidor retorna el siguiente mensaje
+
+-> []
+
+cuando ya se realiza el ingreso y despues la solicitud por medio del metodo GET el sistema retorna el siguente mensaje 
+
+[
+  {
+    "id": 1,
+    "tipo": "espacion de exparsimiento",
+    "descripcion": "la comunidad nececita un parque o lugar de exparsimiento comunitario donde los niños,
+    jovenes y adultos puedan pasar la tarde en comunidad"
+  }
+]
